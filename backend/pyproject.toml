@@ -1,7 +1,7 @@
 [project]
 name = "backend"
 version = "0.1.0"
-description = "Add your description here"
+description = "FastAPI backend for Background Task Runner"
 readme = "README.md"
 authors = [
     { name = "georgeagie", email = "george.agie@icloud.com" }
